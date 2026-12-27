@@ -19,15 +19,28 @@ Robots are the future. Before letting a robot control human, let us see how we c
 * Devastator Tank Mobile Robot Platform
 * Batteries, Power bank, Micro SD card
 * A Gaming laptop.
-* Apple iPhone 7(ARKit)
+* Apple iPhone (ARKit)
 
-### Gamify The ......
-> Coming soon..
+
+## Project Roadmap
+
+We are expanding Gamify the Robotics World into an
+open-source research platform combining robotics,
+gaming, artificial intelligence, mixed reality and
+runtime security.
+
+Our upcoming research includes:
+
+- AI-assisted robotics using AI agent platform
+- Simulation-to-real-world robotics
+- Hand-tracked mixed reality teleoperation
+- Runtime integrity verification
+- Open-source educational tools and experiments
 
 ## Support
 Reach out to me at one of the following places!
-* Website at https://www.delhitechnologyclub.com/
+* Website at https://www.xtrofttech.com/ and https://www.delhitechnologyclub.com/
 * Youtube(Like,Subscribe,Share) at https://www.youtube.com/channel/UCdPG8-d_sRxvRjCWl0nisQw
-* Twitter at https://twitter.com/DelhiTechoClub
-* Instagram at https://www.instagram.com/delhitechnologyclub/
-* Become my Patron : https://www.patreon.com/delhitechnologyclub
+
+
+
